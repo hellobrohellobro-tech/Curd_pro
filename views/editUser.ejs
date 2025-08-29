@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+    <div class="h-screen w-full bg-zinc-900 text-white">
+        <a class="text-md text-blue-400 p-10" href="/read">Read users</a>
+        <h1 class="text-xl text-blue-400 p-2 ml-8" >Update User</h1>
+        <div>
+            <form action="/edited/<%=userdata._id%>" method="post" class="p-4" >
+                <input class=" border-zinc-600  text-lg block m-4 border-2 outline-none p-2 bg-zinc-700 rounded-lg " type="text" placeholder="Enter user name" name="name" value="<%=userdata.name%>" required >
+                <input class=" border-zinc-600 text-lg  block m-4 border-2 outline-none p-2 bg-zinc-700 rounded-lg " type="email" placeholder="Enter user email" name="email" value="<%=userdata.email%>" required >
+                <input class=" border-zinc-600 text-lg  block m-4 border-2 outline-none p-2 bg-zinc-700 rounded-lg " type="text" placeholder="Enter user imageurl" name="image" value="<%=userdata.image%>" required >
+                <button class="px-4 py-2 bg-yellow-500 text-black  rounded-lg outline-none m-4 hover:bg-yellow-600" >Update</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
